@@ -12116,4 +12116,4 @@ section.resume-section .resume-section-content {
 
 /* Text hierarchy: deeper levels keep or shrink size and get lighter */
 .publication-list { font-size: 0.9rem; }
-.publication-list h3, #teaching h3 { font-size: 1.5rem; }
+.publication-list h3 { font-size: 1.5rem; }
